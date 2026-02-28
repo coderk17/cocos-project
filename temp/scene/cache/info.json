@@ -1,0 +1,11 @@
+{
+    "systemInfo": {
+        "arch": "x64",
+        "cpu": "12th Gen Intel(R) Core(TM) i5-1240P",
+        "version": "Windows 11 Home China"
+    },
+    "sceneListMap": {
+        "aca107e9-9dac-47ff-a248-162af6c82914": "D:\\project\\cocos-project\\MindYourStep\\assets\\Scenes\\Main.scene"
+    },
+    "deviceMd5": "ce96c1d6a8e27072ff0a7bff3fbf0e52"
+}

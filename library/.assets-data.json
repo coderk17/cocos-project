@@ -1,0 +1,102 @@
+{
+  "1770ac41-abae-4e80-8c42-ee991c011f4f": {
+    "url": "db://assets/Scenes",
+    "value": {},
+    "versionCode": 1
+  },
+  "aca107e9-9dac-47ff-a248-162af6c82914": {
+    "url": "db://assets/Scenes/Main.scene",
+    "value": {
+      "depends": [
+        "5f0765a7-e730-4ab4-949b-2e455d338aa5",
+        "620b6bf3-0369-4560-837f-2a2c00b73c26",
+        "1263d74c-8167-4928-91a6-4e2672411f47@a804a",
+        "1263d74c-8167-4928-91a6-4e2672411f47@801ec",
+        "763f61d5-1807-4a83-a485-1a313bc7a6c9",
+        "d26452cd-c430-48e7-ab00-33603b70dd91",
+        "d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0",
+        "6f01cf7f-81bf-4a7e-bd5d-0afc19696480@b47c0"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8",
+        "94a26dc0-9e82-4b9d-bdb1-e6e955626ff9"
+      ]
+    },
+    "versionCode": 2
+  },
+  "cce56d3f-c015-46dd-a69a-3b806e16011f": {
+    "url": "db://assets/Scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "94a26dc0-9e82-4b9d-bdb1-e6e955626ff9": {
+    "url": "db://assets/Scripts/PlayerController.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "67504d15-21d3-40ff-a0d4-4d4c97b910d6": {
+    "url": "db://assets/Animations/OneStep.anim",
+    "value": {},
+    "versionCode": 2
+  },
+  "775a7051-7443-4903-b2dd-e1ea4ab66506": {
+    "url": "db://assets/Animations",
+    "value": {},
+    "versionCode": 1
+  },
+  "ee4318e5-785a-4476-a714-579d6330d2bf": {
+    "url": "db://assets/oneStep.anim",
+    "value": {},
+    "versionCode": 2
+  },
+  "147b731e-c81c-4fef-805f-860ae88d3b26": {
+    "url": "db://assets/Animations/oneStep.anim",
+    "value": {},
+    "versionCode": 2
+  },
+  "60952672-3796-4fa0-8556-7f027f2bfd46": {
+    "url": "db://assets/Animations/twoStep.anim",
+    "value": {},
+    "versionCode": 2
+  },
+  "763f61d5-1807-4a83-a485-1a313bc7a6c9": {
+    "url": "db://assets/Animations/oneStep.anim",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 2
+  },
+  "d26452cd-c430-48e7-ab00-33603b70dd91": {
+    "url": "db://assets/Animations/twoStep.anim",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 2
+  },
+  "21abb4b4-3f29-4364-9c41-9005098e02b8": {
+    "url": "db://assets/Prefabs",
+    "value": {},
+    "versionCode": 1
+  },
+  "5f0765a7-e730-4ab4-949b-2e455d338aa5": {
+    "url": "db://assets/Prefabs/Cube.prefab",
+    "value": {
+      "depends": [
+        "620b6bf3-0369-4560-837f-2a2c00b73c26",
+        "1263d74c-8167-4928-91a6-4e2672411f47@a804a"
+      ],
+      "dependScripts": []
+    },
+    "versionCode": 2
+  },
+  "3f774c3c-135c-475f-abbd-f52f32f625fb": {
+    "url": "db://assets/Scripts/GameController.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "82167579-1445-41d8-9c8b-fb42784f04dd": {
+    "url": "db://assets/Scripts/GameManager.ts",
+    "value": {},
+    "versionCode": 1
+  }
+}

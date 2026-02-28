@@ -1,0 +1,76 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "Scenes.meta": {
+      "time": 1771989862214.3083
+    },
+    "Scenes": {
+      "time": 1771989946971.847,
+      "uuid": "1770ac41-abae-4e80-8c42-ee991c011f4f"
+    },
+    "Scenes\\Main.scene.meta": {
+      "time": 1771989897631.3054
+    },
+    "Scenes\\Main.scene": {
+      "time": 1772275517758.7961,
+      "uuid": "aca107e9-9dac-47ff-a248-162af6c82914"
+    },
+    "Scripts.meta": {
+      "time": 1771997897219.3022
+    },
+    "Scripts": {
+      "time": 1772270045032.5735,
+      "uuid": "cce56d3f-c015-46dd-a69a-3b806e16011f"
+    },
+    "Scripts\\PlayerController.ts.meta": {
+      "time": 1771997922102.9187
+    },
+    "Scripts\\PlayerController.ts": {
+      "time": 1772190324645.761,
+      "uuid": "94a26dc0-9e82-4b9d-bdb1-e6e955626ff9"
+    },
+    "Animations.meta": {
+      "time": 1772175236002.3782
+    },
+    "Animations": {
+      "time": 1772190166168.9773,
+      "uuid": "775a7051-7443-4903-b2dd-e1ea4ab66506"
+    },
+    "Animations\\oneStep.anim.meta": {
+      "time": 1772184712709.5361
+    },
+    "Animations\\oneStep.anim": {
+      "time": 1772190118448.3774,
+      "uuid": "763f61d5-1807-4a83-a485-1a313bc7a6c9"
+    },
+    "Animations\\twoStep.anim.meta": {
+      "time": 1772190166176.9897
+    },
+    "Animations\\twoStep.anim": {
+      "time": 1772190198439.3677,
+      "uuid": "d26452cd-c430-48e7-ab00-33603b70dd91"
+    },
+    "Prefabs.meta": {
+      "time": 1772269653708.5796
+    },
+    "Prefabs": {
+      "time": 1772269666698.388,
+      "uuid": "21abb4b4-3f29-4364-9c41-9005098e02b8"
+    },
+    "Prefabs\\Cube.prefab.meta": {
+      "time": 1772269666707.2344
+    },
+    "Prefabs\\Cube.prefab": {
+      "time": 1772269666702.3875,
+      "uuid": "5f0765a7-e730-4ab4-949b-2e455d338aa5"
+    },
+    "Scripts\\GameManager.ts.meta": {
+      "time": 1772270045036.4846
+    },
+    "Scripts\\GameManager.ts": {
+      "time": 1772270171493.655,
+      "uuid": "82167579-1445-41d8-9c8b-fb42784f04dd"
+    }
+  },
+  "missing": {}
+}

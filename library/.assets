@@ -1,0 +1,17 @@
+{
+    "version": "1.0.1",
+    "data": {
+        "paths": [
+            "Animations",
+            "Scenes",
+            "Scripts",
+            "Scripts\\PlayerController.ts",
+            "Animations\\oneStep.anim",
+            "Animations\\twoStep.anim",
+            "Scenes\\Main.scene",
+            "Prefabs",
+            "Prefabs\\Cube.prefab",
+            "Scripts\\GameManager.ts"
+        ]
+    }
+}

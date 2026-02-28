@@ -1,0 +1,13 @@
+{
+  "state": {
+    "expandUuids": [
+      "db://assets",
+      "1770ac41-abae-4e80-8c42-ee991c011f4f",
+      "cce56d3f-c015-46dd-a69a-3b806e16011f",
+      "775a7051-7443-4903-b2dd-e1ea4ab66506",
+      "db://internal",
+      "21abb4b4-3f29-4364-9c41-9005098e02b8"
+    ],
+    "sortType": "name"
+  }
+}
